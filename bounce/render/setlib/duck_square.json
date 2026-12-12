@@ -1,0 +1,9 @@
+{
+  "use": "original bright town square for In This Town: I'm Fine!; rubber ducks, two leads and a clear stage",
+  "look": "day",
+  "surface": "concrete",
+  "ambience": ["amb_park", 35],
+  "stage": [-13, -4, 13, 9],
+  "lanes": [],
+  "spots": []
+}

@@ -1,0 +1,37 @@
+{
+  "name": "flip",
+  "role": "the junior town safety officer; anxious, rule-loving and secretly heroic",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#E3AE80",
+    "torso": "#E3AE80",
+    "left_arm": "#E3AE80",
+    "right_arm": "#E3AE80",
+    "left_leg": "#E3AE80",
+    "right_leg": "#E3AE80"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "outfit": {
+    "top": {
+      "style": "jacket",
+      "color": "#F8BF2E",
+      "trim": "#1D3153",
+      "inner": "#FFF2C7"
+    },
+    "bottom": {
+      "style": "jeans",
+      "color": "#28456F",
+      "shoes": "#36D9E8",
+      "sole": "#F3F8FF"
+    }
+  },
+  "accessories": [
+    119537025570923
+  ],
+  "original_design": {
+    "emblem": "shield",
+    "hair_tint": "#5BE8EC",
+    "hair_source": "ben",
+    "builder": "tools/build_duck_town_cast.py"
+  }
+}

@@ -596,6 +596,33 @@ def pizza_box_open(k):
         k.box((0.12, 0.12, 0.06), (x, y, 0.35), "#b45309", rough=0.9, bevel=0.0)
 
 
+def rubber_duck(k):
+    """Classic yellow rubber duck, facing +y; base at z=0, designed to scale from handheld to giant."""
+    yellow, shade, beak = '#FFD13A', '#FFAD20', '#FF7B2D'
+    k.sphere(0.91, (0, -0.18, 0.78), yellow, scale=(0.87, 1.15, 0.72), rough=0.28)
+    k.sphere(0.58, (0, 0.48, 1.34), yellow, scale=(0.84, 0.84, 0.89), rough=0.28)
+    k.sphere(0.24, (0, 0.72, 0.88), yellow, scale=(1.0, 1.2, 0.82), rough=0.28)
+    k.sphere(0.19, (0, 0.95, 1.29), beak, scale=(1.45, 1.0, 0.62), rough=0.35)
+    for side in (-1, 1):
+        k.sphere(0.11, (side*0.31, 0.90, 1.50), '#FFFFFF', scale=(0.85, 0.55, 1.0), rough=0.38)
+        k.sphere(0.059, (side*0.31, 0.96, 1.51), '#172A43', scale=(0.85, 0.50, 1.0), rough=0.4)
+        k.sphere(0.35, (side*0.69, -0.16, 0.85), shade, scale=(0.27, 1.20, 0.65), rough=0.34)
+        k.sphere(0.27, (side*0.72, -0.15, 0.88), yellow, scale=(0.24, 1.05, 0.54), rough=0.28)
+    k.sphere(0.28, (0, -1.00, 1.00), yellow, scale=(0.75, 0.75, 1.05), rough=0.3)
+    k.sphere(0.11, (0, 0.36, 1.82), shade, scale=(0.75, 0.75, 1.25), rough=0.3)
+
+
+def clipboard(k):
+    """Town safety clipboard, with a paper sheet and a visible check mark."""
+    k.box((0.82, 0.08, 1.10), (0, 0, 0.55), '#B55C30', bevel=0.06)
+    k.box((0.72, 0.035, 0.92), (0, 0.065, 0.52), '#FFF6DA', bevel=0.01)
+    k.box((0.32, 0.09, 0.13), (0, 0.11, 1.03), '#253553', bevel=0.02)
+    for z in (0.83, 0.67, 0.51):
+        k.box((0.45, 0.015, 0.03), (0.05, 0.09, z), '#427F87', bevel=0.0)
+    k.box((0.13, 0.02, 0.04), (-0.19, 0.10, 0.32), '#37AA80', rot=(0, 35, 0), bevel=0.0)
+    k.box((0.27, 0.02, 0.04), (-0.08, 0.10, 0.36), '#37AA80', rot=(0, -45, 0), bevel=0.0)
+
+
 def finish_ribbon(k):
     """Two posts with a finish banner on top and a ribbon across (race finish line)."""
     for x in (-4.0, 4.0):
@@ -611,7 +638,7 @@ BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name 
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon rubber_duck clipboard").split()}
 
 
 def build(name, parent=None):

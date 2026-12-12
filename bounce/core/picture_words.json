@@ -995,6 +995,14 @@
     "verb:run",
     "prop:finish_ribbon"
    ]
+  },
+  {
+   "words": ["duck", "ducks"],
+   "need": ["prop:rubber_duck"]
+  },
+  {
+   "words": ["clipboard"],
+   "need": ["held:clipboard", "prop:clipboard"]
   }
  ]
 }

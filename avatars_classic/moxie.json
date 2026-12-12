@@ -1,0 +1,37 @@
+{
+  "name": "moxie",
+  "role": "the fearless prankster who thinks every warning is a dare",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#A65B43",
+    "torso": "#A65B43",
+    "left_arm": "#A65B43",
+    "right_arm": "#A65B43",
+    "left_leg": "#A65B43",
+    "right_leg": "#A65B43"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "outfit": {
+    "top": {
+      "style": "hoodie",
+      "color": "#7946D8",
+      "trim": "#20364E",
+      "inner": "#F9FAFF"
+    },
+    "bottom": {
+      "style": "jeans",
+      "color": "#26344F",
+      "shoes": "#FF5B98",
+      "sole": "#FFF3D5"
+    }
+  },
+  "accessories": [
+    76933646020995
+  ],
+  "original_design": {
+    "emblem": "smile",
+    "hair_tint": "#FF63AB",
+    "hair_source": "lily",
+    "builder": "tools/build_duck_town_cast.py"
+  }
+}
